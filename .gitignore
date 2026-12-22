@@ -1,0 +1,51 @@
+# Environment variables and secrets
+.env
+.env.*
+*.env
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+dist/
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Uploaded files and generated data
+data/
+uploads/
+temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+coverage/
+
+# Test media files
+backend/test_download.mp4
+*.mp4.next
+
+# Private development notes
+Prompt.txt
+Frontend/AGENTS.md
+Frontend/CLAUDE.md
