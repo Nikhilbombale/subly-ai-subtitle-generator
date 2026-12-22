@@ -1,4 +1,4 @@
-\# Subly – AI Subtitle Generator
+\# Subly â€“ AI Subtitle Generator
 
 
 
@@ -14,7 +14,7 @@ Subly provides a web-based interface where users can upload media files, process
 
 
 
-\## 🚀 Features
+\## ðŸš€ Features
 
 
 
@@ -42,7 +42,7 @@ Subly provides a web-based interface where users can upload media files, process
 
 
 
-\## 🛠️ Tech Stack
+\## ðŸ› ï¸ Tech Stack
 
 
 
@@ -114,7 +114,7 @@ Subly provides a web-based interface where users can upload media files, process
 
 
 
-\## 🏗️ Project Architecture
+\## ðŸ—ï¸ Project Architecture
 
 
 
@@ -144,7 +144,7 @@ Subly follows a frontend and backend architecture.
 
 
 
-\## 📂 Project Structure
+\## ðŸ“‚ Project Structure
 
 
 
@@ -152,71 +152,71 @@ Subly follows a frontend and backend architecture.
 
 Subly/
 
-│
+â”‚
 
-├── backend/
+â”œâ”€â”€ backend/
 
-│   ├── app/
+â”‚   â”œâ”€â”€ app/
 
-│   │   ├── api/
+â”‚   â”‚   â”œâ”€â”€ api/
 
-│   │   ├── auth/
+â”‚   â”‚   â”œâ”€â”€ auth/
 
-│   │   ├── controllers/
+â”‚   â”‚   â”œâ”€â”€ controllers/
 
-│   │   ├── db/
+â”‚   â”‚   â”œâ”€â”€ db/
 
-│   │   ├── models/
+â”‚   â”‚   â”œâ”€â”€ models/
 
-│   │   ├── schemas/
+â”‚   â”‚   â”œâ”€â”€ schemas/
 
-│   │   ├── services/
+â”‚   â”‚   â”œâ”€â”€ services/
 
-│   │   ├── tasks/
+â”‚   â”‚   â”œâ”€â”€ tasks/
 
-│   │   ├── celery\_app.py
+â”‚   â”‚   â”œâ”€â”€ celery\_app.py
 
-│   │   ├── config.py
+â”‚   â”‚   â”œâ”€â”€ config.py
 
-│   │   └── whisper\_loader.py
+â”‚   â”‚   â””â”€â”€ whisper\_loader.py
 
-│   │
+â”‚   â”‚
 
-│   ├── main.py
+â”‚   â”œâ”€â”€ main.py
 
-│   ├── requirements.txt
+â”‚   â”œâ”€â”€ requirements.txt
 
-│   └── Dockerfile
+â”‚   â””â”€â”€ Dockerfile
 
-│
+â”‚
 
-├── Frontend/
+â”œâ”€â”€ Frontend/
 
-│   ├── src/
+â”‚   â”œâ”€â”€ src/
 
-│   │   ├── app/
+â”‚   â”‚   â”œâ”€â”€ app/
 
-│   │   ├── components/
+â”‚   â”‚   â”œâ”€â”€ components/
 
-│   │   └── lib/
+â”‚   â”‚   â””â”€â”€ lib/
 
-│   ├── package.json
+â”‚   â”œâ”€â”€ package.json
 
-│   └── Dockerfile
+â”‚   â””â”€â”€ Dockerfile
 
-│
+â”‚
 
-├── data/
+â”œâ”€â”€ data/
 
-├── docker-compose.yml
+â”œâ”€â”€ docker-compose.yml
 
-├── FLOWCHART.md
+â”œâ”€â”€ FLOWCHART.md
 
-├── QUICK\_START.md
+â”œâ”€â”€ QUICK\_START.md
 
-├── README.md
+â”œâ”€â”€ README.md
 
-└── .gitignore
+â””â”€â”€ .gitignore
 
 ```
 
@@ -226,7 +226,7 @@ Subly/
 
 
 
-\## ⚙️ Installation and Setup
+\## âš™ï¸ Installation and Setup
 
 
 
@@ -256,7 +256,7 @@ Install the following tools before running the project:
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/Nikhilbombale/subly-ai-subtitle-generator
 
 ```
 
@@ -490,7 +490,7 @@ http://localhost:3000
 
 
 
-\## 🔄 Application Workflow
+\## ðŸ”„ Application Workflow
 
 
 
@@ -560,7 +560,7 @@ Frontend Subtitle Access
 
 
 
-\## 🔐 Security
+\## ðŸ” Security
 
 
 
@@ -578,7 +578,7 @@ Frontend Subtitle Access
 
 
 
-\## 📸 Application Screenshots
+\## ðŸ“¸ Application Screenshots
 
 
 
@@ -602,7 +602,7 @@ Screenshots of the application can be added here to demonstrate:
 
 
 
-\## 🎯 Future Improvements
+\## ðŸŽ¯ Future Improvements
 
 
 
@@ -622,7 +622,7 @@ Screenshots of the application can be added here to demonstrate:
 
 
 
-\## 👨‍💻 Author
+\## ðŸ‘¨â€ðŸ’» Author
 
 
 
@@ -634,11 +634,11 @@ MCA Graduate | Python Developer
 
 
 
-GitHub: Add your GitHub profile link here.
+GitHub: https://github.com/Nikhilbombale
 
 
 
-LinkedIn: Add your LinkedIn profile link here.
+LinkedIn: https://www.linkedin.com/in/nikhil-bombale-8a70a128b/
 
 
 
@@ -646,7 +646,7 @@ LinkedIn: Add your LinkedIn profile link here.
 
 
 
-\## ⭐ Acknowledgements
+\## â­ Acknowledgements
 
 
 
@@ -666,4 +666,4 @@ LinkedIn: Add your LinkedIn profile link here.
 
 
 
-\*\*Subly – Making subtitle generation simple with AI.\*\*
+\*\*Subly â€“ Making subtitle generation simple with AI.\*\*
